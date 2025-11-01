@@ -1,0 +1,221 @@
+/*
+    Trinity Neuroth
+    File Name: styles.css
+    Date: 10/30/25
+*/
+
+/*CSS Reset*/
+body, header, nav, main, footer, img, h1, h2, h3, ul, section, figure, figcaption{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/*Style rules for body and images*/
+body{
+    background-color: #8FBC8F;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+/* Style rule to hide tablet-desk*/
+.tablet-desk{
+    display: none;
+}
+
+/*Style rules for header content*/
+header{
+    text-align: center;
+    color: #006400;
+    padding: 3%;
+}
+
+header h1{
+    font-size: 3em;
+    font-family: "Arimo", sans-serif;
+    text-shadow: 4px 4px 12px #006400;
+}
+
+header h3{
+    font-style: oblique;
+    font-size: 1.50em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Style rules for nav area*/
+nav{
+    background-color: rgb(196, 146, 150);
+}
+
+nav ul{
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li{
+    display: block;
+    font-size: 1.25em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    border: 2px solid #000;
+    border-radius: 2px;
+}
+
+nav li a{
+    display: block;
+    color: #006400;
+    text-align: center;
+    padding: 2%;
+    text-decoration: none;
+}
+
+/* Style rules for main content*/
+main{
+    padding: 2%;
+    background-color: #D8BFD8;
+    font-family: "Nunito", sans-serif;
+}
+
+main h2{
+    color: #006400;
+    font-size: 2em;
+}
+
+ main p{
+    color:#000;
+    font-size: 1.25em;
+
+ }
+
+ main a{
+    text-decoration: none;
+    color: #8FBC8F;
+    font-weight: bold;
+ }
+
+ main ul{
+    list-style-type: circle;
+    font-size: 1.20em;
+ }
+
+ main ul li:nth-of-type(odd){
+    background-color: #DDA0DD;
+ }
+
+ section, figure{
+    padding: 2%;
+ }
+
+ figure{
+    border: 3px solid #000;
+    margin: 2% auto;
+    background-color: #8FBC8F;
+    text-align: center; 
+    box-shadow: 5px 5px 15px #000;
+ }
+
+ figcaption{
+    padding: 2%;
+ }
+
+ section h1{
+    font-size: 3em;
+ }
+
+ #Printing3D ul{
+    margin-left: 10%;
+ }
+
+footer{
+    text-align: center;
+    font-size: 1.0em;
+    color:#000;
+    font-weight: bold;
+}
+
+/*Media query for tablet view*/
+@media screen and (min-width: 600px), print{
+    .tablet-desk{
+        display: block;
+    }
+    .mobile{
+        display: none;
+    }
+
+    nav li{
+        border: none;
+        display: inline-block;
+        font-size: 1.25em;
+    }
+
+    nav li a{
+        padding: 1.25em;
+    }
+
+    .grid{
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-gap: 10px;
+    }
+
+    section{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+}
+
+/*Media query for desktop*/
+@media screen and (min-width: 1000px), print{
+
+    .tablet-desk{
+        display: block;
+    }
+
+    .mobile{
+        display: none;
+    }
+    
+    body{
+        background: linear-gradient(#8FBC8F, #DDA0DD);
+        background-repeat: no-repeat;
+    }
+    
+    /*Style rules for nav in desktop view*/
+    nav li{
+        display: inline-block;
+        font-size: 1.50em;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: bold;
+    }
+
+    nav li a{
+        display: block;
+        color: #006400;
+        text-align: center;
+        padding: 0.5em;
+        text-decoration: none;
+    }
+
+    nav li a:link {
+        color:#006400;
+    }
+
+    nav li a:hover{
+        color:#FFD700;
+    }
+
+    nav li a:active{
+        color: #fff;
+    }
+
+    main{
+        overflow: auto;
+    }
+    
+    footer{
+        clear: left;
+    }
+}
